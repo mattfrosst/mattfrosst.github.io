@@ -1,12 +1,11 @@
 {
   "basics": {
     "name": "Matthew Frosst",
-    "label": "",
+    "label": "McDonald Institute Postdoctoral Fellow in the Astrophysics of Dark Matter",
     "image": "",
     "email": "frosst.matt@gmail.com",
-    "phone": "+61 412 450 745",
     "url": "https://www.linkedin.com/in/matthew-frosst-720353266/",
-    "summary": "A PhD candidate in computational astrophysics, searching for the next step in their career.",
+    "summary": "Postdoctoral research fellow at Queen's University, with a PhD in computational astrophysics from the University of Western Australia. Significant experience in statistical modelling, large-scale data analysis, embedded development, and high-performance computing (HPC). Known for leading international research teams, building reproducible HPC pipelines, and delivering actionable insights from some of the world's largest datasets.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -30,37 +29,89 @@
       "area": "Computational Astrophysics",
       "studyType": "PhD",
       "startDate": "2022-02-15",
-      "endDate": "2025-11-14",
-      "highlights": ["Led several multinational research collaborations focused on accurately executing high-resolution simulations of galaxy evolution on world-leading high performance supercomputers.", "Developed new methods for studying galaxy structure and evolution in massive, time-variable simulation datasets by applying statistical data analysis, computational modelling, and machine learning.", "Responsible for the operation and analysis of ~150+ million CPU-hours of simulation data, valued at >30 million USD."]
+      "endDate": "2026-02",
+      "highlights": [
+        "Led and assisted with multi-national computing projects involving 150+ million CPU-hours, specialising in large-scale simulations of galaxy formation and evolution.",
+        "Developed and implemented large-scale data pipelines in Python, C, and R to analyse massive simulation datasets.",
+        "Authored 7 peer-reviewed publications on quantitative modelling, statistical inference, and large-scale data analysis."
+      ]
     },
     {
       "institution": "Queen's University",
       "location": "Kingston, Canada",
       "url": "https://www.queensu.ca",
-      "area": "Physics",
+      "area": "Physics, Engineering Physics & Astronomy",
       "studyType": "MSc",
-      "startDate": "2019-04-01",
-      "endDate": "2022-10-01"
+      "startDate": "2019-03",
+      "endDate": "2022-01"
     },
     {
       "institution": "Queen's University",
       "location": "Kingston, Canada",
       "url": "https://www.queensu.ca",
-      "area": "Physics",
+      "area": "Physics, Engineering Physics & Astronomy",
       "studyType": "BSc, Honours",
       "startDate": "2015-09-01",
-      "endDate": "2019-04-01"
+      "endDate": "2019-03"
     }
   ],
   "work": [
     {
-      "name": "Queen's University",
-      "position": "Consultant Data Scientist",
-      "url": "",
+      "name": "Queen's University, Department of Physics, Engineering Physics & Astronomy",
+      "location": "Kingston, Canada",
+      "position": "McDonald Institute Postdoctoral Fellow in the Astrophysics of Dark Matter",
+      "url": "https://www.queensu.ca/research/centres-institutes/astroparticle-physics",
+      "startDate": "2026-11",
+      "endDate": "",
+      "summary": "",
+      "highlights": [
+        "Leading a new research program on disc galaxy evolution using state-of-the-art cosmological simulations, connecting simulated galaxy structure and kinematics to observations.",
+        "Completing doctoral research on stellar bar formation, and contributing to ongoing international collaborations.",
+        "Developing analysis pipelines on national HPC infrastructure.",
+        "Mentoring graduate and undergraduate students in the Queen's Astronomy Research Group."
+      ]
+    },
+    {
+      "name": "International Centre for Radio Astronomy Research, University of Western Australia",
+      "location": "Perth, Australia",
+      "position": "Senior Software Engineer",
+      "url": "https://www.icrar.org/",
+      "startDate": "2026-02",
+      "endDate": "2026-11",
+      "summary": "",
+      "highlights": [
+        "Developed and maintained embedded software solutions enabling sub-femtosecond precision on the SKA-Mid telescope.",
+        "Designed and tested software-hardware interfaces, diagnosing complex interactions between firmware, electronics, timing systems, and physical hardware via hands-on prototyping and validation.",
+        "Applied structured software development practices including Git-based version control, modular code architecture, code review, and test-driven development to develop reliable software for scientific instrumentation.",
+        "Translated scientific and system-level requirements into software implementations by collaborating with external stakeholders, researchers, and engineers to resolve technical challenges."
+      ]
+    },
+    {
+      "name": "European Southern Observatory",
+      "location": "Munich, Germany",
+      "position": "Research Associate",
+      "url": "https://www.eso.org/",
+      "startDate": "2025-03",
+      "endDate": "2025-06",
+      "summary": "",
+      "highlights": [
+        "Recipient of prestigious SSDF Scholarship; completed a four month research program with European partners.",
+        "Developed advanced models with HPC-ready integration to compare galaxy simulations to telescope observations by applying knowledge of forward modelling and Bayesian analysis.",
+        "Supported multi-national teams by optimising simulation and observational I/O and pipeline performance."
+      ]
+    },
+    {
+      "name": "Queen's University, Department of Physics, Engineering Physics & Astronomy",
+      "location": "Kingston, Canada",
+      "position": "Data Scientist",
+      "url": "https://www.queensu.ca/",
       "startDate": "2017-01-01",
       "endDate": "2019-01-01",
-      "summary": "Led team to provide data analysis and data visualisation support using Python, R, and SQL, to the Queen's University Physics Department.",
-      "highlights": ["Communicated key analytics to leadership through technical reports, custom dashboards, and presentations.", "Resulted in statistically significant increases in student retention and test scores, and a reduced workload for teaching assistants."]
+      "summary": "",
+      "highlights": [
+        "Delivered analytics dashboards and reporting pipelines for student performance and resource optimisation.",
+        "Presented data insights to department heads and lecturers, leading to measurable improvements in instructional quality and YoY retention of undergraduate Physics majors."
+      ]
     }
   ],
   "volunteer": [
@@ -72,7 +123,11 @@
       "startDate": "2024-01-01",
       "endDate": "2025-02-10",
       "summary": "Attended monthly Senior Staff meetings to advocate on behalf of the interests of PhD Students.",
-      "highlights": ["Oversaw PhD stipend increase of 2,000 AUD.", "Initiated the creation of a ~60,000 AUD cash pool for article publication fees.", "Helped to reorganise the PhD annual milestone system to promote efficiency and high-quality research."]
+      "highlights": [
+        "Secured a 1,200 AUD stipend raise and a 45,000 AUD publication fund.",
+        "Recommended solutions for student infrastructure needs and data storage concerns during HPC policy discussions.",
+        "Initiated reform in PhD progress milestones to align performance metrics with student needs and research output."
+      ]
     },
     {
       "organization": "International Centre for Radio Astronomy Research",
@@ -82,7 +137,11 @@
       "startDate": "2023-01-01",
       "endDate": "2024-02-10",
       "summary": "Participated as student representative to the ICRAR DEI committee.",
-      "highlights": ["Organised workshops discussing the professional development and mental health of students and early-career researchers.", "Oversaw the creation of the Renu Sharma Scholarship in Astronomy and Astrophysics which provides 10,000 AUD for women, Aboriginal and Torres Strait Islanders studying astronomy and astrophysics at the University of Western Australia."]
+      "highlights": [
+        "Liaison to ICRAR Visiting Fellow for Senior Women+ in Astronomy.",
+        "Organised sessions to help the professional development of students and early-career researchers.",
+        "Championed the creation of the Renu Sharma Scholarship in Astronomy and Astrophysics, providing 10,000 AUD for women, Aboriginal and Torres Strait Islanders studying astronomy and astrophysics at the University of Western Australia."
+      ]
     },
     {
       "organization": "International Centre for Radio Astronomy Research",
@@ -91,8 +150,11 @@
       "url": "",
       "startDate": "2022-02-14",
       "endDate": "2024-02-01",
-      "summary": "Organised the Computational-Theory Group meetings",
-      "highlights": ["Led weekly meetings of the Computational--Theory Group, a UWA science unit focused applying state-of-the-art supercomputer simulations and sophisticated theoretical models to astrophysical problems.", "Organised conferences, speaker presentations, and community events (e.g., monthly BBQ's and an annual half-marathon charity run)."]
+      "summary": "Organised the Computational-Theory Group meetings.",
+      "highlights": [
+        "Led weekly meetings of a 15+ member research unit applying simulation techniques on HPCs to astrophysics research.",
+        "Coordinated and led workshops, speaker presentations, and social events (e.g., monthly BBQ's, charity runs, etc.)."
+      ]
     },
     {
       "organization": "",
@@ -102,37 +164,93 @@
       "startDate": "2024",
       "endDate": "",
       "summary": "Refereed journal articles for the following scientific publishers:",
-      "highlights": ["American Astronomical Society (AAS)"]
+      "highlights": [
+					"American Astronomical Society (AAS)",
+					"The Astrophysical Journal (ApJ)"
+      ]
+    },
+    {
+      "organization": "University of Western Australia",
+      "location": "Perth, Australia",
+      "position": "ICRAR Student Day Conference Chair",
+      "url": "",
+      "startDate": "2024",
+      "endDate": "2024",
+      "summary": "Chair of the local organising committee of a day-long graduate student focused conference for 50+ attendees.",
+      "highlights": []
+    },
+    {
+      "organization": "University of Western Australia",
+      "location": "Perth, Australia",
+      "position": "ASA Annual Science Meeting Committee",
+      "url": "",
+      "startDate": "2024",
+      "endDate": "2024",
+      "summary": "Helped to organise the Astronomical Society of Australia Annual Science Meeting, hosting 500+ national and international scientists.",
+      "highlights": [
+        "Oversaw the finance budget. Event was significantly under budget."
+      ]
+    },
+    {
+      "organization": "University of Western Australia",
+      "location": "Perth, Australia",
+      "position": "ICRAR Stargirls Camp Volunteer",
+      "url": "",
+      "startDate": "2022",
+      "endDate": "2026",
+      "summary": "",
+      "highlights": []
     }
   ],
   "awards": [
     {
       "title": "Science Support Discretionary Fund Recipient",
-      "date": "2024-12-15",
+      "date": "2025",
       "awarder": "European Southern Observatory (ESO)",
       "url": "",
       "summary": "Competitive funding which supports early-career researchers and PhD students to travel and work at ESO HQ in Munich, Germany."
     },
     {
+      "title": "Graduate Research School Travel Award",
+      "date": "2024",
+      "awarder": "University of Western Australia",
+      "url": "",
+      "summary": ""
+    },
+    {
       "title": "Student Travel Assistance Scheme",
-      "date": "2024-01-01",
+      "date": "2024",
       "awarder": "Astronomical Society of Australia",
       "url": "",
       "summary": "Competitive funding which supports the travel requirements of PhD students or early-career researchers."
     },
     {
+      "title": "Best Student Talk",
+      "date": "2023",
+      "awarder": "ASTRO3D Annual Science Meeting",
+      "url": "",
+      "summary": ""
+    },
+    {
       "title": "Research Training Program Stipend",
-      "date": "2022-02-14",
+      "date": "2022",
       "awarder": "Government of Australia",
       "url": "",
-      "summary": "Competitive funding worth >200,000 AUD to support the training of PhD students. Covers tuition and a living stipend."
+      "summary": "Competitive funding worth 225,000 AUD to support the training of PhD students. Covers tuition and a living stipend."
     },
     {
       "title": "CFHT Summer Student Program",
-      "date": "2021-01-01",
+      "date": "2021",
       "awarder": "Canada-France-Hawaii Telescope (CFHT)",
       "url": "",
-      "summary": "Funding to attend the CFHT Summer Student Program at one of the worlds most critical observatories in Hawaii, US. Online due to COVID-19."
+      "summary": "Funding to attend the CFHT Summer Student Program at one of the world's most critical observatories in Hawaii, US. Online due to COVID-19."
+    },
+    {
+      "title": "Best Undergraduate Physics Teaching Assistant",
+      "date": "2021",
+      "awarder": "Queen's University",
+      "url": "",
+      "summary": ""
     }
   ],
   "references": [
