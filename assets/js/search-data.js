@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Here, you can find some selected experiences on my CV. You can also download a more detailed version by clicking the .pdf buttom above!",
+          description: "Here, you can find some selected experiences on my CV. You can also download a more detailed version by clicking the .pdf button above!",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
