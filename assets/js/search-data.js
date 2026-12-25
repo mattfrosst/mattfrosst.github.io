@@ -61,11 +61,37 @@ ninja.data = [{
             },},{id: "news-completed-the-public-data-release-of-probes-i-amp-amp-ii-totalling-4000-galaxy-rotation-curves-and-light-profiles-accessible-here",
           title: 'Completed the public data release of PROBES I &amp;amp;amp; II, totalling ~4000 galaxy...',
           description: "",
-          section: "News",},{id: "news-new-article-origins-and-lifetimes-of-secular-and-tidal-bars-in-simulated-disc-galaxies",
-          title: 'New article - Origins and lifetimes of secular and tidal bars in simulated...',
+          section: "News",},{id: "news-new-preprint-origins-and-lifetimes-of-secular-and-tidal-bars-in-simulated-disc-galaxies",
+          title: 'New preprint - Origins and lifetimes of secular and tidal bars in simulated...',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_7/";
+            },},{id: "news-i-completed-my-phd-in-computational-astrophysics-at-the-university-of-western-australia-and-joined-the-international-centre-for-radio-astronomy-research-icrar-as-a-senior-software-engineer-working-on-the-ska-mid-telescope",
+          title: 'I completed my PhD in computational astrophysics at the University of Western Australia,...',
+          description: "",
+          section: "News",},{id: "news-new-article-formation-time-scales-for-stellar-bars-in-diverse-galactic-discs",
+          title: 'New article - Formation time-scales for stellar bars in diverse galactic discs',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_9/";
+            },},{id: "news-new-article-origins-and-lifetimes-of-secular-and-tidal-bars-in-simulated-disc-galaxies",
+          title: 'New article - Origins and lifetimes of secular and tidal bars in simulated...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_10/";
+            },},{id: "news-new-article-the-geckos-survey-assembly-history-of-the-lenticular-galaxy-ngc-3957",
+          title: 'New article - The GECKOS survey: assembly history of the lenticular galaxy NGC...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_11/";
+            },},{id: "news-i-started-as-the-mcdonald-institute-postdoctoral-fellow-in-the-astrophysics-of-dark-matter-at-queen-s-university-in-kingston-canada",
+          title: 'I started as the McDonald Institute Postdoctoral Fellow in the Astrophysics of Dark...',
+          description: "",
+          section: "News",},{id: "news-two-new-preprints-from-the-geckos-survey",
+          title: 'Two new preprints from the GECKOS survey',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_13/";
             },},{id: "projects-probes-i-data-stone-et-al-2022",
           title: 'PROBES I data; Stone et al. 2022',
           description: "Here, you can download the PROBES I dataset, and read some further information on its contents and selection.",
